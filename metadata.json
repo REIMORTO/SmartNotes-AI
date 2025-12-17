@@ -1,0 +1,5 @@
+{
+  "name": "SmartNotes AI",
+  "description": "Um bloco de notas inteligente e moderno onde você pode organizar suas ideias e usar a IA Gemini para melhorar seus textos. Inclui gerenciamento de favoritos e busca instantânea.",
+  "requestFramePermissions": []
+}
